@@ -1,6 +1,6 @@
 # Amazon WishList Wrapper
 
-[![Donate](https://img.shields.io/badge/Donate-PayPal-blue?style=flat-square)](https://paypal.me/fast0n) ![GitHub package.json version](https://img.shields.io/github/package-json/v/fast0n/AmazonWishListWrapper) [![Build Status](https://travis-ci.org/Fast0n/AmazonWishListWrapper.svg?branch=master)](https://travis-ci.org/Fast0n/AmazonWishListWrapper) [![GitHub license](https://img.shields.io/github/license/Fast0n/AmazonWishListWrapper)](https://github.com/Fast0n/AmazonWishListWrapper/LICENSE)
+[![Donate](https://img.shields.io/badge/Donate-PayPal-blue?style=flat-square)](https://paypal.me/fast0n) ![GitHub package.json version](https://img.shields.io/github/package-json/v/fast0n/AmazonWishListWrapper) [![GitHub license](https://img.shields.io/github/license/Fast0n/AmazonWishListWrapper)](https://github.com/Fast0n/AmazonWishListWrapper/blob/master/LICENSE)
 
 ## How does it work
 
