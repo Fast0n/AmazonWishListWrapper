@@ -1,6 +1,6 @@
 {
   "name": "AmazonWishListWrapper",
-  "version": "0.0.2",
+  "version": "0.1.0",
   "scripts": {
     "start": "node server.js"
   },
@@ -11,7 +11,11 @@
     "npid": "^0.4.0"
   },
   "repository": {
-    "url": "https://github.com/Fast0n/"
+    "url": "https://github.com/Fast0n/AmazonWishListWrapper"
   },
-  "license": "GPL"
+  "license": "Apache-2.0",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  }
 }
